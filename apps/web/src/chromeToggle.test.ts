@@ -84,8 +84,8 @@ describe("chrome wordmark (pageview-wordmark)", () => {
   });
 
   it("uses PAGEVIEW as the README H1 (V-3)", () => {
-    const en = readFileSync(join(repoRoot, "README.md"), "utf8");
-    const zh = readFileSync(join(repoRoot, "README.zh-CN.md"), "utf8");
+    const en = readFileSync(join(repoRoot, "README.en-US.md"), "utf8");
+    const zh = readFileSync(join(repoRoot, "README.md"), "utf8");
     expect(en.startsWith("# PAGEVIEW\n")).toBe(true);
     expect(zh.startsWith("# PAGEVIEW\n")).toBe(true);
   });
@@ -102,8 +102,8 @@ describe("chrome wordmark (pageview-wordmark)", () => {
 
 describe("README tree toggle (V-docs)", () => {
   it("describes the Tree chrome toggle without Show/Collapse or a Single label", () => {
-    const en = readFileSync(join(repoRoot, "README.md"), "utf8");
-    const zh = readFileSync(join(repoRoot, "README.zh-CN.md"), "utf8");
+    const en = readFileSync(join(repoRoot, "README.en-US.md"), "utf8");
+    const zh = readFileSync(join(repoRoot, "README.md"), "utf8");
     expect(en).toMatch(/Tree/);
     expect(en).not.toMatch(/Tree \| Single/);
     expect(zh).not.toMatch(/Tree \| Single/);

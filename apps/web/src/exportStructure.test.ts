@@ -138,8 +138,8 @@ describe("overlay Export (P0-7 / P1-1)", () => {
 
 describe("README export (docs)", () => {
   it("mentions Export PNG in both languages", () => {
-    const en = readFileSync(join(repoRoot, "README.md"), "utf8");
-    const zh = readFileSync(join(repoRoot, "README.zh-CN.md"), "utf8");
+    const en = readFileSync(join(repoRoot, "README.en-US.md"), "utf8");
+    const zh = readFileSync(join(repoRoot, "README.md"), "utf8");
     expect(en).toMatch(/Export.*PNG/i);
     expect(zh).toMatch(/导出.*PNG/);
   });
